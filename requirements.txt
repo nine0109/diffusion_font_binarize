@@ -1,0 +1,33 @@
+# Diffusion Font Binarization - Requirements
+# RTX 5090 (sm_120) 지원을 위해 PyTorch 2.5+ 필요
+
+# PyTorch with CUDA 12.4+ (RTX 5090 지원)
+# 설치 명령어:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+
+torch>=2.5.0
+torchvision>=0.20.0
+
+# Hugging Face Diffusers
+diffusers>=0.30.0
+transformers>=4.40.0
+accelerate>=0.30.0
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Training utilities
+tensorboard>=2.15.0
+tqdm>=4.65.0
+
+# Configuration
+pyyaml>=6.0
+omegaconf>=2.3.0
+
+# Optional: Weights & Biases for experiment tracking
+# wandb>=0.16.0
+
+# Optional: xFormers for memory-efficient attention
+# xformers>=0.0.25

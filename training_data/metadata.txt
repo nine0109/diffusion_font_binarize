@@ -1,0 +1,13 @@
+=== 학습 데이터 메타데이터 ===
+
+source_png_dir: c:/AI/DEV/Tools/bmp_font_optimize\sample/LG_PNG_125
+source_bmp_dir: c:/AI/DEV/Tools/bmp_font_optimize\sample/LG_BMP_125
+num_original_pairs: 289
+threshold_range: 115-145
+num_thresholds: 31
+total_input_files: 8959
+target_size: 512
+structure:
+  input: 각 threshold 레벨로 이진화된 PNG (노이즈 입력)
+  condition: 원본 grayscale PNG (조건 입력)
+  target: 깨끗한 BMP (목표 출력)
